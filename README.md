@@ -25,7 +25,7 @@ Needs `python3`. Tested on macOS only.
 
 ## Use
 
-- Click a theme to apply it. It takes a few seconds.
+- Click a theme (e.g. **DoomsDay**) to apply it. It takes a few seconds.
 - **Original** puts your previous look back.
 - On a layout that ships with Herdr, a copy called `themed` is made first, because shipped layouts are replaced at start.
 

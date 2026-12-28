@@ -2,6 +2,8 @@ import { View, div } from "gpui-kit";
 import { h_flex } from "gpui-base";
 import { exec, appHome, theme, checking, shared } from "herdr";
 
+const LABELS = { doomsday: "DoomsDay" };
+
 // Click a theme to apply it to the shown layout; "Original" puts the old look back.
 export default class ThemeSwitcher extends View {
   init(props, cx) {
@@ -29,8 +31,8 @@ export default class ThemeSwitcher extends View {
     const t = theme();
     return h_flex().size_full().px(10).gap(8).items_center().bg(t.chrome).border_t(1).border_color(t.border).text_color(t.foreground).text_size(13)
       .child(div().text_color(t.muted).child("主題"))
-      .children((this.themes ?? []).map(name => this.row(t, name, ["apply", name])))
-      .child(this.row(t, "原本 Original", ["reset"]))
+      .children((this.themes ?? []).map(name => this.row(t, LABELS[name] ?? name, ["apply", name])))
+      .child(this.row(t, "Original", ["reset"]))
       .when(Boolean(this.error), el => el.child(div().text_color(t.blocked).child(this.error)));
   }
 }

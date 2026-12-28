@@ -26,7 +26,7 @@ cp -R herdr-themes/mods/theme-switcher ~/.config/herdr-app/mods/
 ## 使用
 
 - 點主題名稱就套用，要等幾秒。
-- **原本** 會換回你原來的樣子。
+- **Original** 會換回你原來的樣子。
 - 用的是 Herdr 內建版面時，會先複製一份 `themed`（內建版面每次啟動都會被蓋掉）。
 
 ## 新增自己的主題
