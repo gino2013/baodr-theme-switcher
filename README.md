@@ -1,6 +1,6 @@
 **English** | [繁體中文](README.zh-TW.md)
 
-# herdr-themes
+# baodr-theme-switcher
 
 Switch the look of [Herdr](https://herdr.dev) (colors and background images) from a small bar at the bottom.
 
@@ -11,14 +11,14 @@ Switch the look of [Herdr](https://herdr.dev) (colors and background images) fro
 Paste this to your agent inside Herdr:
 
 ```
-Install this Herdr mod: https://github.com/gino2013/herdr-themes (mods/theme-switcher). Read the code first.
+Install this Herdr mod: https://github.com/gino2013/baodr-theme-switcher (mods/theme-switcher). Read the code first.
 ```
 
 Or by hand:
 
 ```sh
-git clone https://github.com/gino2013/herdr-themes
-cp -R herdr-themes/mods/theme-switcher ~/.config/herdr-app/mods/
+git clone https://github.com/gino2013/baodr-theme-switcher
+cp -R baodr-theme-switcher/mods/theme-switcher ~/.config/herdr-app/mods/
 ```
 
 Needs `python3`. Tested on macOS only.
@@ -27,7 +27,7 @@ Needs `python3`. Tested on macOS only.
 
 - Click a theme (e.g. **DoomsDay**) to apply it. It takes a few seconds.
 - **Original** puts your previous look back.
-- With [herdr-quota-bar](https://github.com/gino2013/herdr-quota-bar) installed, its 中/EN button also switches the language of these buttons. Without it they are in Chinese (**末日毛孩隊** is DoomsDay, **原版** is Original).
+- With [baodr-quota-bar](https://github.com/gino2013/baodr-quota-bar) installed, its 中/EN button also switches the language of these buttons. Without it they are in Chinese (**末日毛孩隊** is DoomsDay, **原版** is Original).
 - On a layout that ships with Herdr, a copy called `themed` is made first, because shipped layouts are replaced at start.
 
 ## Add your own theme

@@ -1,6 +1,6 @@
 [English](README.md) | **繁體中文**
 
-# herdr-themes
+# baodr-theme-switcher
 
 在 [Herdr](https://herdr.dev) 底部點一下，就能換整體主題（配色和背景圖）。
 
@@ -11,14 +11,14 @@
 把這段貼給你在 Herdr 裡的 agent：
 
 ```
-安裝這個 Herdr mod：https://github.com/gino2013/herdr-themes（mods/theme-switcher），先讀程式碼。
+安裝這個 Herdr mod：https://github.com/gino2013/baodr-theme-switcher（mods/theme-switcher），先讀程式碼。
 ```
 
 或手動安裝：
 
 ```sh
-git clone https://github.com/gino2013/herdr-themes
-cp -R herdr-themes/mods/theme-switcher ~/.config/herdr-app/mods/
+git clone https://github.com/gino2013/baodr-theme-switcher
+cp -R baodr-theme-switcher/mods/theme-switcher ~/.config/herdr-app/mods/
 ```
 
 需要 `python3`。目前只在 macOS 測過。
@@ -27,7 +27,7 @@ cp -R herdr-themes/mods/theme-switcher ~/.config/herdr-app/mods/
 
 - 點主題名稱就套用，要等幾秒。
 - **Original** 會換回你原來的樣子。
-- 有裝 [herdr-quota-bar](https://github.com/gino2013/herdr-quota-bar) 時，按它的「中／EN」，這裡的按鈕也會跟著換語言；沒裝就固定顯示中文（**末日毛孩隊** 是 DoomsDay，**原版** 是 Original）。
+- 有裝 [baodr-quota-bar](https://github.com/gino2013/baodr-quota-bar) 時，按它的「中／EN」，這裡的按鈕也會跟著換語言；沒裝就固定顯示中文（**末日毛孩隊** 是 DoomsDay，**原版** 是 Original）。
 - 用的是 Herdr 內建版面時，會先複製一份 `themed`（內建版面每次啟動都會被蓋掉）。
 
 ## 新增自己的主題
