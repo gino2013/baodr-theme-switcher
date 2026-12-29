@@ -27,6 +27,7 @@ Needs `python3`. Tested on macOS only.
 
 - Click a theme (e.g. **DoomsDay**) to apply it. It takes a few seconds.
 - **Original** puts your previous look back.
+- With [herdr-quota-bar](https://github.com/gino2013/herdr-quota-bar) installed, its 中/EN button also switches the language of these buttons. Without it they are in Chinese (**末日毛孩隊** is DoomsDay, **原版** is Original).
 - On a layout that ships with Herdr, a copy called `themed` is made first, because shipped layouts are replaced at start.
 
 ## Add your own theme

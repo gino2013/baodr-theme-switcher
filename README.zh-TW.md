@@ -27,6 +27,7 @@ cp -R herdr-themes/mods/theme-switcher ~/.config/herdr-app/mods/
 
 - 點主題名稱就套用，要等幾秒。
 - **Original** 會換回你原來的樣子。
+- 有裝 [herdr-quota-bar](https://github.com/gino2013/herdr-quota-bar) 時，按它的「中／EN」，這裡的按鈕也會跟著換語言；沒裝就固定顯示中文（**末日毛孩隊** 是 DoomsDay，**原版** 是 Original）。
 - 用的是 Herdr 內建版面時，會先複製一份 `themed`（內建版面每次啟動都會被蓋掉）。
 
 ## 新增自己的主題
